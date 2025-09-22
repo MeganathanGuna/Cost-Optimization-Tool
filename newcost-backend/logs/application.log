@@ -1,0 +1,114 @@
+2025-08-01T16:41:20.545+05:30  INFO 19724 --- [main] com.example.newcost.NewcostApplication   : Starting NewcostApplication using Java 17.0.12 with PID 19724 (D:\Cost-Optimization-Tool\newcost-backend\target\classes started by meganathan in D:\Cost-Optimization-Tool\newcost-backend)
+2025-08-01T16:41:20.557+05:30 DEBUG 19724 --- [main] com.example.newcost.NewcostApplication   : Running with Spring Boot v3.3.4, Spring v6.1.13
+2025-08-01T16:41:20.560+05:30  INFO 19724 --- [main] com.example.newcost.NewcostApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-01T16:41:21.910+05:30  INFO 19724 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-01T16:41:22.024+05:30  INFO 19724 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 97 ms. Found 2 JPA repository interfaces.
+2025-08-01T16:41:23.265+05:30  INFO 19724 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-01T16:41:23.286+05:30  INFO 19724 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-01T16:41:23.287+05:30  INFO 19724 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2025-08-01T16:41:23.432+05:30  INFO 19724 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-01T16:41:23.433+05:30  INFO 19724 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2770 ms
+2025-08-01T16:41:23.737+05:30  INFO 19724 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-01T16:41:23.893+05:30  INFO 19724 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-08-01T16:41:23.989+05:30  INFO 19724 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-01T16:41:24.697+05:30  INFO 19724 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-01T16:41:24.779+05:30  INFO 19724 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-01T16:41:25.487+05:30  INFO 19724 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e4ac598
+2025-08-01T16:41:25.490+05:30  INFO 19724 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-01T16:41:25.626+05:30  WARN 19724 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-01T16:41:25.628+05:30  WARN 19724 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-01T16:41:27.302+05:30  INFO 19724 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-01T16:41:27.540+05:30  INFO 19724 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T16:41:33.997+05:30  WARN 19724 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-01T16:41:34.028+05:30  WARN 19724 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e92b4889-d4db-4f79-9a83-afd9311c5b8e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-01T16:41:34.040+05:30  INFO 19724 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-01T16:41:34.308+05:30 DEBUG 19724 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 19 mappings in 'requestMappingHandlerMapping'
+2025-08-01T16:41:34.448+05:30 DEBUG 19724 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-01T16:41:34.652+05:30 DEBUG 19724 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-01T16:41:34.701+05:30 DEBUG 19724 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-01T16:41:34.890+05:30  INFO 19724 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-01T16:41:34.907+05:30  INFO 19724 --- [main] com.example.newcost.NewcostApplication   : Started NewcostApplication in 15.341 seconds (process running for 16.51)
+2025-08-01T18:53:39.735+05:30  INFO 19724 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T18:53:39.985+05:30  INFO 19724 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-01T18:53:40.168+05:30  INFO 19724 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-01T18:53:50.219+05:30  INFO 25548 --- [main] com.example.newcost.NewcostApplication   : Starting NewcostApplication using Java 17.0.12 with PID 25548 (D:\Cost-Optimization-Tool\newcost-backend\target\classes started by meganathan in D:\Cost-Optimization-Tool\newcost-backend)
+2025-08-01T18:53:50.223+05:30 DEBUG 25548 --- [main] com.example.newcost.NewcostApplication   : Running with Spring Boot v3.3.4, Spring v6.1.13
+2025-08-01T18:53:50.226+05:30  INFO 25548 --- [main] com.example.newcost.NewcostApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-01T18:53:51.857+05:30  INFO 25548 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-01T18:53:52.084+05:30  INFO 25548 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 205 ms. Found 2 JPA repository interfaces.
+2025-08-01T18:53:54.327+05:30  INFO 25548 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-01T18:53:54.350+05:30  INFO 25548 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-01T18:53:54.351+05:30  INFO 25548 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2025-08-01T18:53:54.529+05:30  INFO 25548 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-01T18:53:54.530+05:30  INFO 25548 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4156 ms
+2025-08-01T18:53:54.935+05:30  INFO 25548 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-01T18:53:55.158+05:30  INFO 25548 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-08-01T18:53:55.271+05:30  INFO 25548 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-01T18:53:56.254+05:30  INFO 25548 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-01T18:53:56.338+05:30  INFO 25548 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-01T18:53:57.601+05:30  INFO 25548 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52f43225
+2025-08-01T18:53:57.606+05:30  INFO 25548 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-01T18:53:57.722+05:30  WARN 25548 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-01T18:53:57.724+05:30  WARN 25548 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-01T18:53:59.589+05:30  INFO 25548 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-01T18:53:59.708+05:30  INFO 25548 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T18:54:06.872+05:30  WARN 25548 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-01T18:54:06.907+05:30  WARN 25548 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 29ebd00a-d8ca-45fc-a76f-45ad1e8cf411
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-01T18:54:06.925+05:30  INFO 25548 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-01T18:54:07.247+05:30 DEBUG 25548 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 19 mappings in 'requestMappingHandlerMapping'
+2025-08-01T18:54:07.412+05:30 DEBUG 25548 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-01T18:54:07.629+05:30 DEBUG 25548 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-01T18:54:07.692+05:30 DEBUG 25548 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-01T18:54:07.926+05:30  INFO 25548 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-01T18:54:07.942+05:30  INFO 25548 --- [main] com.example.newcost.NewcostApplication   : Started NewcostApplication in 18.838 seconds (process running for 20.367)
+2025-08-01T18:59:44.296+05:30  INFO 25548 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T18:59:44.419+05:30  INFO 25548 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-01T18:59:44.575+05:30  INFO 25548 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-01T18:59:54.713+05:30  INFO 24904 --- [main] com.example.newcost.NewcostApplication   : Starting NewcostApplication using Java 17.0.12 with PID 24904 (D:\Cost-Optimization-Tool\newcost-backend\target\classes started by meganathan in D:\Cost-Optimization-Tool\newcost-backend)
+2025-08-01T18:59:54.718+05:30 DEBUG 24904 --- [main] com.example.newcost.NewcostApplication   : Running with Spring Boot v3.3.4, Spring v6.1.13
+2025-08-01T18:59:54.720+05:30  INFO 24904 --- [main] com.example.newcost.NewcostApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-01T18:59:56.808+05:30  INFO 24904 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-01T18:59:56.952+05:30  INFO 24904 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 119 ms. Found 2 JPA repository interfaces.
+2025-08-01T18:59:59.205+05:30  INFO 24904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-01T18:59:59.223+05:30  INFO 24904 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-01T18:59:59.227+05:30  INFO 24904 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2025-08-01T18:59:59.370+05:30  INFO 24904 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-01T18:59:59.370+05:30  INFO 24904 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4511 ms
+2025-08-01T18:59:59.758+05:30  INFO 24904 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-01T18:59:59.931+05:30  INFO 24904 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-08-01T19:00:00.061+05:30  INFO 24904 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-01T19:00:00.883+05:30  INFO 24904 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-01T19:00:00.971+05:30  INFO 24904 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-01T19:00:01.626+05:30  INFO 24904 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42b4df5a
+2025-08-01T19:00:01.631+05:30  INFO 24904 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-01T19:00:01.734+05:30  WARN 24904 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-01T19:00:01.735+05:30  WARN 24904 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-01T19:00:03.156+05:30  INFO 24904 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-01T19:00:03.265+05:30  INFO 24904 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T19:00:09.546+05:30  WARN 24904 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-01T19:00:09.579+05:30  WARN 24904 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 9087c8e1-2680-49ec-bfeb-997b5b8465b8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-01T19:00:09.593+05:30  INFO 24904 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-01T19:00:09.847+05:30 DEBUG 24904 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 19 mappings in 'requestMappingHandlerMapping'
+2025-08-01T19:00:09.997+05:30 DEBUG 24904 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-01T19:00:10.207+05:30 DEBUG 24904 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-01T19:00:10.261+05:30 DEBUG 24904 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-01T19:00:10.499+05:30  INFO 24904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-01T19:00:10.512+05:30  INFO 24904 --- [main] com.example.newcost.NewcostApplication   : Started NewcostApplication in 17.429 seconds (process running for 18.946)
+2025-08-01T19:08:12.555+05:30  INFO 24904 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-01T19:08:12.634+05:30  INFO 24904 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-01T19:08:12.709+05:30  INFO 24904 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
