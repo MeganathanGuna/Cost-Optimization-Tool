@@ -1,0 +1,67 @@
+<mat-sidenav mode="side" opened class="sidenav">
+  <div class="sidenav-header">
+    <img src="assets/logo.png" alt="Company Logo" class="logo" />
+    <h2>Cost Optimization Tool</h2>
+  </div>
+  <mat-form-field appearance="fill" style="width: 300px; margin-bottom: 15px;">
+  <mat-label>Select AWS Region</mat-label>
+  <mat-select [(value)]="selectedRegion" (selectionChange)="onRegionChange()">
+    <mat-option *ngFor="let region of regions" [value]="region.value">
+      {{ region.label }}
+    </mat-option>
+  </mat-select>
+</mat-form-field>
+  <mat-nav-list>
+    <mat-expansion-panel expanded="true">
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          <mat-icon>attach_money</mat-icon>
+          Cost Optimization
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <mat-nav-list>
+        <a mat-list-item routerLink="/dashboard" routerLinkActive="active">
+          <mat-icon>dashboard</mat-icon> Dashboard
+        </a>
+        <a mat-list-item routerLink="/instances" routerLinkActive="active">
+          <mat-icon>computer</mat-icon> Instances
+        </a>
+        <a mat-list-item routerLink="/volumes" routerLinkActive="active">
+          <mat-icon>storage</mat-icon> Volumes
+        </a>
+        <a mat-list-item routerLink="/snapshots" routerLinkActive="active">
+          <mat-icon>photo_camera</mat-icon> Snapshots
+        </a>
+        <a mat-list-item routerLink="/elastic-ips" routerLinkActive="active">
+          <mat-icon>swap_horiz</mat-icon> Elastic IPs
+        </a>
+        <a mat-list-item routerLink="/buckets" routerLinkActive="active">
+          <mat-icon>folder</mat-icon> Buckets
+        </a>
+        <a mat-list-item routerLink="/rds-recommendations" routerLinkActive="active">
+          <mat-icon>storage</mat-icon> RDS Recommendations
+        </a>
+      </mat-nav-list>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          <mat-icon>security</mat-icon>
+          WAF
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+      <mat-nav-list>
+        <a mat-list-item routerLink="/security-remediate" routerLinkActive="active">
+          <mat-icon>security</mat-icon> Security Remediate
+        </a>
+      </mat-nav-list>
+    </mat-expansion-panel>
+    <div class="profile-card mat-elevation-z2">
+  <div class="profile-line"><strong> Account Name: {{ accountName }}</strong></div>
+  <div class="profile-line"><strong> {{ currentTime | date: 'M/d/yy, h:mm a' }}</strong></div>
+  <button mat-button class="logout-button" (click)="logout()"><strong>LOGOUT</strong></button>
+</div>
+
+  </mat-nav-list>
+</mat-sidenav>

@@ -1,0 +1,41 @@
+<div class="login-wrapper">
+  <!-- Left: Cloud Provider -->
+  <div class="login-left">
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Select Provider</mat-label>
+      <mat-select [(value)]="selectedProvider" (selectionChange)="onProviderChange($event.value)">
+        <mat-option value="AWS">AWS</mat-option>
+        <mat-option value="GCP">GCP</mat-option>
+        <mat-option value="AZURE">Azure</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+
+  <button mat-button class="logout-button" (click)="logout()"><strong>LOGOUT</strong></button>
+
+  <!-- Right: Stored Accounts Dropdown and Login Form -->
+  <div class="login-right" *ngIf="selectedProvider === 'AWS'">
+    <mat-form-field appearance="fill" class="full-width">
+  <mat-label>Stored AWS Accounts</mat-label>
+  <mat-select (selectionChange)="onAccountSelect($event.value)">
+    <mat-option *ngFor="let account of storedAccounts" [value]="account">
+      {{ account.accountName }}
+
+      <button mat-icon-button color="warn" (click)="deleteAccount(account.accountName); $event.stopPropagation();">
+          <mat-icon>delete</mat-icon>
+        </button>
+
+    </mat-option>
+    
+    <mat-option value="add-new">➕ Add New Account</mat-option>
+  </mat-select>
+</mat-form-field>
+
+
+    <div *ngIf="showLoginForm">
+      <app-login-form></app-login-form>
+    </div>
+  </div>
+
+  
+</div>    

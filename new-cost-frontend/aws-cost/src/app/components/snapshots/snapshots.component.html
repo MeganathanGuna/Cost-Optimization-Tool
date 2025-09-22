@@ -1,0 +1,78 @@
+<div class="container">
+  <h2 class="page-title">EBS Snapshots Details</h2>
+
+  <mat-card>
+    <mat-card-content>
+      <div class="table-container">
+
+        <!-- Loading Spinner -->
+        <div *ngIf="isLoading" class="loading-spinner">
+          <mat-spinner></mat-spinner>
+        </div>
+
+        <!-- No Data Message -->
+        <div *ngIf="!isLoading && (!dataSource?.data || dataSource.data.length === 0)" class="no-data-message">
+          No EBS snapshots available for this region.
+        </div>
+
+        <!-- Table and Paginator -->
+        <div *ngIf="!isLoading && (dataSource?.data || []).length > 0">
+          <table mat-table [dataSource]="dataSource" matSort class="mat-elevation-z2">
+
+            <!-- Name Column -->
+            <ng-container matColumnDef="Name">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Name</th>
+              <td mat-cell *matCellDef="let element">{{element.Name || 'N/A'}}</td>
+            </ng-container>
+
+            <!-- Snapshot ID Column -->
+            <ng-container matColumnDef="SnapshotId">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Snapshot ID</th>
+              <td mat-cell *matCellDef="let element">{{element.SnapshotId}}</td>
+            </ng-container>
+
+            <!-- Volume Size Column -->
+            <ng-container matColumnDef="VolumeSizeGB">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Volume Size (GB)</th>
+              <td mat-cell *matCellDef="let element">{{element.VolumeSizeGB}}</td>
+            </ng-container>
+
+            <!-- Storage Used Column -->
+            <ng-container matColumnDef="StorageUsedGB">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Storage Used (GB)</th>
+              <td mat-cell *matCellDef="let element">
+                {{element.StorageUsedGB >= 0 ? element.StorageUsedGB.toFixed(2) : 'N/A'}}
+              </td>
+            </ng-container>
+
+            <!-- Storage Tier Column -->
+            <ng-container matColumnDef="StorageTier">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Storage Tier</th>
+              <td mat-cell *matCellDef="let element">{{element.StorageTier}}</td>
+            </ng-container>
+
+            <!-- Status Column -->
+            <ng-container matColumnDef="Status">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Status</th>
+              <td mat-cell *matCellDef="let element">{{element.Status}}</td>
+            </ng-container>
+
+            <!-- Start Time Column -->
+            <ng-container matColumnDef="StartTime">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Start Time</th>
+              <td mat-cell *matCellDef="let element">{{element.StartTime | date:'medium'}}</td>
+            </ng-container>
+
+            <!-- Header and Rows -->
+            <tr mat-header-row *matHeaderRowDef="displayedColumns" class="sticky-header"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+          </table>
+
+          <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons></mat-paginator>
+        </div>
+
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

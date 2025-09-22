@@ -1,0 +1,74 @@
+<div class="container">
+  <h2 class="page-title">S3 BUCKETS</h2>
+
+  <mat-card>
+    <mat-card-content>
+      <div class="table-container">
+
+        <!-- Loading Spinner -->
+        <div *ngIf="isLoading" class="loading-spinner">
+          <mat-spinner></mat-spinner>
+        </div>
+
+        <!-- No Data Message -->
+        <div *ngIf="!isLoading && (!dataSource?.data || dataSource.data.length === 0)" class="no-data-message">
+          No S3 buckets available for this region.
+        </div>
+
+        <!-- Table and Paginator -->
+        <div *ngIf="!isLoading && (dataSource?.data || []).length > 0">
+          <table mat-table [dataSource]="dataSource" matSort class="mat-elevation-z2">
+
+            <!-- Bucket Name Column -->
+            <ng-container matColumnDef="bucket_name">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Bucket Name</th>
+              <td mat-cell *matCellDef="let element">{{element.bucket_name}}</td>
+            </ng-container>
+
+            <!-- Bucket Size Column -->
+            <ng-container matColumnDef="bucket_size">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Size</th>
+              <td mat-cell *matCellDef="let element">{{element.bucket_size}}</td>
+            </ng-container>
+
+            <!-- Bucket Type Column -->
+            <ng-container matColumnDef="bucket_type">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Storage Class</th>
+              <td mat-cell *matCellDef="let element">{{element.bucket_type}}</td>
+            </ng-container>
+
+            <!-- Region Column -->
+            <ng-container matColumnDef="region">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Region</th>
+              <td mat-cell *matCellDef="let element">{{element.region}}</td>
+            </ng-container>
+
+            <!-- Recommendation Column -->
+            <ng-container matColumnDef="recommendation">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Recommendation</th>
+              <td mat-cell *matCellDef="let element">
+                <span [class.recommendation]="element.recommendation !== 'No recommendation'">
+                  {{element.recommendation}}
+                </span>
+              </td>
+            </ng-container>
+
+            <!-- Estimated Savings Column -->
+            <ng-container matColumnDef="estimated_savings">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Estimated Savings (USD)</th>
+              <td mat-cell *matCellDef="let element">{{element.estimated_savings || '-'}}</td>
+            </ng-container>
+
+            <!-- Header and Rows -->
+            <tr mat-header-row *matHeaderRowDef="displayedColumns" class="sticky-header"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+          </table>
+
+          <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons></mat-paginator>
+        </div>
+
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

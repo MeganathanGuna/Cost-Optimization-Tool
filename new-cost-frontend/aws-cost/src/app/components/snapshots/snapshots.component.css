@@ -1,0 +1,25 @@
+.page-title {
+  margin-bottom: 16px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.no-data-message {
+  text-align: center;
+  padding: 20px 0;
+  font-style: italic;
+  color: gray;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+}

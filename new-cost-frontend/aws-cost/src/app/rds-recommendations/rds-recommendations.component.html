@@ -1,0 +1,107 @@
+<div class="container">
+  <h2 class="page-title">RDS Recommendations</h2>
+
+  <mat-card>
+    <mat-card-content>
+      <div class="table-container">
+
+        <!-- Loading Spinner -->
+        <div *ngIf="isLoading" class="loading-spinner">
+          <mat-spinner diameter="50"></mat-spinner>
+          <p>Loading RDS recommendations...</p>
+        </div>
+
+        <!-- No Data Message -->
+        <div *ngIf="!isLoading && dataSource?.data?.length === 0" class="no-data-message">
+          No RDS recommendations available for this region.
+        </div>
+
+        <!-- Table and Paginator -->
+        <div *ngIf="!isLoading && (dataSource?.data || []).length > 0">
+          <table mat-table [dataSource]="dataSource" matSort class="mat-elevation-z2">
+
+            <!-- DB Instance Identifier -->
+            <ng-container matColumnDef="dbInstanceIdentifier">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Instance ID</th>
+              <td mat-cell *matCellDef="let element">{{ element.dbInstanceIdentifier }}</td>
+            </ng-container>
+
+            <!-- DB Cluster Identifier -->
+            <ng-container matColumnDef="dbClusterIdentifier">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Cluster ID</th>
+              <td mat-cell *matCellDef="let element">{{ element.dbClusterIdentifier || '-' }}</td>
+            </ng-container>
+
+            <!-- Engine -->
+            <ng-container matColumnDef="engine">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Engine</th>
+              <td mat-cell *matCellDef="let element">{{ element.engine }}</td>
+            </ng-container>
+
+            <!-- Utilization -->
+            <ng-container matColumnDef="utilization">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Utilization</th>
+              <td mat-cell *matCellDef="let element">{{ element.utilization || '-' }}</td>
+            </ng-container>
+
+            <!-- Finding -->
+            <ng-container matColumnDef="finding">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Finding</th>
+              <td mat-cell *matCellDef="let element">{{ element.finding || '-' }}</td>
+            </ng-container>
+
+            <!-- Current Instance Types -->
+            <ng-container matColumnDef="currentInstanceTypes">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Current Type</th>
+              <td mat-cell *matCellDef="let element">{{ element.currentInstanceTypes?.join(', ') || '-' }}</td>
+            </ng-container>
+
+            <!-- Current Storage Type -->
+            <ng-container matColumnDef="currentStorageType">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Storage Type</th>
+              <td mat-cell *matCellDef="let element">{{ element.currentStorageType || '-' }}</td>
+            </ng-container>
+
+            <!-- Current Price -->
+            <ng-container matColumnDef="currentPrice">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Current Price (USD)</th>
+              <td mat-cell *matCellDef="let element">{{ element.currentPrice || '-' }}</td>
+            </ng-container>
+
+            <!-- Current On-Demand Price -->
+            <ng-container matColumnDef="currentOndemandPrice">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Current On-Demand Price (USD)</th>
+              <td mat-cell *matCellDef="let element">{{ element.currentOndemandPrice || '-' }}</td>
+            </ng-container>
+
+            <!-- Recommended Instance Types -->
+            <ng-container matColumnDef="recommendedInstanceTypes">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Recommended Type</th>
+              <td mat-cell *matCellDef="let element">{{ element.recommendedInstanceTypes?.join(', ') || '-' }}</td>
+            </ng-container>
+
+            <!-- Recommended Price -->
+            <ng-container matColumnDef="recommendedPrice">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Recommended Price (USD)</th>
+              <td mat-cell *matCellDef="let element">{{ element.recommendedPrice || '-' }}</td>
+            </ng-container>
+
+            <!-- Recommended On-Demand Price -->
+            <ng-container matColumnDef="recommendedOndemandPrice">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Recommended On-Demand Price (USD)</th>
+              <td mat-cell *matCellDef="let element">{{ element.recommendedOndemandPrice || '-' }}</td>
+            </ng-container>
+
+            <!-- Header and Rows -->
+            <tr mat-header-row *matHeaderRowDef="displayedColumns" class="sticky-header"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+          </table>
+
+          <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons></mat-paginator>
+        </div>
+
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

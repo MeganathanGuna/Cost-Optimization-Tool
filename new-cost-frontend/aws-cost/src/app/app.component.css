@@ -1,0 +1,13 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    overflow-x: hidden;  /* Prevent horizontal overflow */
+  }
+  
+  /* Ensuring no overflow happens on the page */
+  .mat-sidenav-content {
+    position: relative;
+    z-index: 1;  /* Ensuring the content is above the background */
+  }
+  

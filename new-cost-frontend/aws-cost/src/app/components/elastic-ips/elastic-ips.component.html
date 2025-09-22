@@ -1,0 +1,66 @@
+<div class="container">
+  <h2 class="page-title">Elastic IPs Details</h2>
+
+  <mat-card>
+    <mat-card-content>
+      <div class="table-container">
+
+        <!-- Loading Spinner -->
+        <div *ngIf="isLoading" class="loading-spinner">
+          <mat-spinner></mat-spinner>
+        </div>
+
+        <!-- No Data Message -->
+        <div *ngIf="!isLoading && (!dataSource?.data || dataSource.data.length === 0)" class="no-data-message">
+          No Elastic IPs available for this region.
+        </div>
+
+        <!-- Table and Paginator -->
+        <div *ngIf="!isLoading && (dataSource?.data || []).length > 0">
+          <table mat-table [dataSource]="dataSource" matSort class="mat-elevation-z2">
+
+            <!-- Public IP Column -->
+            <ng-container matColumnDef="publicIp">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Public IP</th>
+              <td mat-cell *matCellDef="let element">{{element.publicIp}}</td>
+            </ng-container>
+
+            <!-- Association ID Column -->
+            <ng-container matColumnDef="associationId">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Association ID</th>
+              <td mat-cell *matCellDef="let element">{{element.associationId || 'Not associated'}}</td>
+            </ng-container>
+
+            <!-- Unassociation ID Column -->
+            <ng-container matColumnDef="unassociationId">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Status</th>
+              <td mat-cell *matCellDef="let element">
+                {{element.associationId ? 'Associated' : 'Unassociated'}}
+              </td>
+            </ng-container>
+
+            <!-- Potential Savings USD -->
+            <ng-container matColumnDef="potentialSavingsUSD">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Potential Savings (USD)</th>
+              <td mat-cell *matCellDef="let element">{{element.potentialSavingsUSD}}</td>
+            </ng-container>
+
+            <!-- Reason -->
+            <ng-container matColumnDef="reason">
+              <th mat-header-cell *matHeaderCellDef mat-sort-header>Reason</th>
+              <td mat-cell *matCellDef="let element">{{element.reason}}</td>
+            </ng-container>
+
+            <!-- Header and Rows -->
+            <tr mat-header-row *matHeaderRowDef="displayedColumns" class="sticky-header"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+          </table>
+
+          <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons></mat-paginator>
+        </div>
+
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

@@ -1,0 +1,36 @@
+.login-wrapper {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.login-left, .login-right {
+  flex: 1;
+}
+
+.full-width {
+  width: 100%;
+}
+.account-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.account-name {
+  flex-grow: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.delete-icon {
+  margin-left: 577px;
+  cursor: pointer;
+}
+
+
+
